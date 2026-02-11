@@ -36,7 +36,7 @@
   },
   "dependencies": {
     "@xterm/xterm": "^5.5.0",
-    "axios": "^1.11.0",
+    "axios": "^1.13.5",
     "chalk": "^4.1.2",
     "cors": "^2.8.5",
     "cron": "^3.1.6",
